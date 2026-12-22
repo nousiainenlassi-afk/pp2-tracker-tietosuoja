@@ -4,7 +4,7 @@ title: PP2 Tracker – tietosuojaseloste / Privacy policy
 
 # PP2 Tracker – tietosuojaseloste / Privacy policy
 
-*Päivitetty / Updated: 1.12.2026*
+*Päivitetty / Updated: 22.12.2026*
 
 ## Suomeksi
 
@@ -18,6 +18,7 @@ tekijöiden tuote eikä heidän hyväksymänsä.
   Sovellus lukee ruutua vain laitteessa: se etsii pelin nostoviestit (laji ja paino) ja
   kisatyypin ja laskee tuloksen. Kisan jälkeen se lukee punnituksen tuloslistan ja vertaa korostettua omaa riviä (vain pisteitä) laskurin tulokseen; muiden pelaajien nimimerkkejä ei tallenneta eikä kirjata lokiin. **Ruutukuvia ei tallenneta eikä lähetetä minnekään.** Ainoa poikkeus: jokaisesta lasketusta kalasta sovellus säilyttää laitteen väliaikaisessa muistissa pienen rajauksen pelin viestialueesta (ei koko ruutua), viimeiset kahdeksan. Ne ovat vikaraporttia varten eivätkä lähde laitteesta, ellet itse lähetä vikaraporttia. Ruudun
   luku päättyy, kun painat *Lopeta ruudun luku* tai suljet ilmoituksen.
+- **Saalishistoria.** Lasketut kalat (laji, paino, aika), kisatyyppi, järven nimi ja oma tulos tallennetaan sovelluksen omaan tallennustilaan laitteessa. Voit poistaa kisoja historiasta, ja kaikki poistuu, kun poistat sovelluksen. Tiedot eivät lähde laitteesta, ellet itse vie niitä taulukkona.
 - **Testikuva (valinnainen).** Jos painat itse *Tallenna testikuva*, yksi ruutukuva ja siitä
   luetut nostot tallennetaan laitteen sovelluskohtaiseen kansioon. Ne eivät lähde laitteesta,
   ellet itse lähetä niitä.
@@ -77,6 +78,7 @@ product of, or endorsed by, Procyon Products or the makers of the game.
   catch messages (species and weight) and the contest type and calculates the result. After a contest it reads the weigh-in results list and compares your highlighted own row (the score only) with the counter's result; other players' nicknames are not stored or written to the log.
   **Screenshots are not stored or sent anywhere.** The only exception: for each counted fish the app keeps a small crop of the game's message area (not the full screen), the last eight, in the device's temporary storage. They are for the bug report and do not leave the device unless you send a bug report yourself. Reading stops when you press *Stop screen
   reading* or close the notification.
+- **Catch history.** Counted fish (species, weight, time), the contest type, the lake name and your own result are stored in the app's own storage on the device. You can delete contests from the history, and everything is removed when you uninstall the app. The data does not leave the device unless you export it as a table yourself.
 - **Test image (optional).** Only if you press *Save test image* yourself, one screenshot and
   the catches read from it are saved to the app's own folder on your device. They do not leave
   the device unless you send them yourself.
