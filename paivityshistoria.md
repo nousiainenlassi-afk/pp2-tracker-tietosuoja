@@ -7,7 +7,17 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.2.0 beta** (22.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.3.0 beta** (23.12.2026). Päivitykset tulevat Google Play Kaupasta.
+
+## Uutta versiossa 1.3.0
+
+*23.12.2026*
+
+- Kalapaikat (valinnainen): avaa minimap, kun olet reiällä, niin siitä reiästä saadut kalat tallentuvat oikeaan paikkaan.
+- Näytä kartalla: saalishistorian kalapaikat näkyvät pisteinä PP2 Kalapaikat -sovelluksessa. Tiedot pysyvät puhelimessasi.
+- Laskuri huomaa, jos ruudunluku katkeaa, ja palauttaa sen itse.
+- Korjattu: englanninkielisen pelin "Rudd" (sorva) saattoi jäädä laskematta.
+- Korjattu: tauko kalaviestin aikana saattoi laskea kalan kahdesti.
 
 ## Uutta versiossa 1.2.0
 
@@ -111,6 +121,16 @@ Uusin versio: **1.2.0 beta** (22.12.2026). Päivitykset tulevat Google Play Kaup
 
 <details markdown="1">
 <summary><b>🇬🇧 English</b></summary>
+
+## New in 1.3.0
+
+*23 December 2026*
+
+- Fishing spots (optional): open the minimap while you are at a hole, and the fish caught there are saved at the right spot.
+- Show on map: see the spots from your catch history as dots in the PP2 Kalapaikat app. The data stays on your phone.
+- The counter notices if screen reading stops and restores it.
+- Fixed: "Rudd" was sometimes not counted.
+- Fixed: pausing during a catch message could count a fish twice.
 
 ## New in 1.2.0
 
