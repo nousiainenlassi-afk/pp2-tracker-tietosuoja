@@ -4,7 +4,7 @@ title: PP2 Tracker – tietosuojaseloste / Privacy policy
 
 # PP2 Tracker – tietosuojaseloste / Privacy policy
 
-*Päivitetty / Updated: 23.12.2026*
+*Päivitetty / Updated: 25.12.2026*
 
 ## Suomeksi
 
@@ -20,6 +20,7 @@ tekijöiden tuote eikä heidän hyväksymänsä.
   luku päättyy, kun painat *Lopeta ruudun luku* tai suljet ilmoituksen.
 - **Saalishistoria.** Lasketut kalat (laji, paino, aika), kisatyyppi, järven nimi ja oma tulos tallennetaan sovelluksen omaan tallennustilaan laitteessa. Voit poistaa kisoja historiasta, ja kaikki poistuu, kun poistat sovelluksen. Tiedot eivät lähde laitteesta, ellet itse vie niitä taulukkona.
 - **Kalapaikat (valinnainen, oletuksena pois).** Jos otat tallennuksen käyttöön, sovellus lukee paikkasi pelin minimapista ja tallentaa sen kalojen yhteyteen laitteeseen. Kyse on paikasta pelin kartalla, ei laitteen sijainnista. Voit poistaa paikat Saaliit-näkymässä. Paikat ja niiden kalat siirtyvät PP2 Kalapaikat -sovellukseen samassa laitteessa vain, kun painat *Näytä kartalla*.
+- **Tulostaso (valinnainen, oletuksena pois).** Jos otat tulostason käyttöön, sovellus tunnistaa järven pelin minimapista ja lukee ruudulta pelin päiväyksen ja kellon. Niitä käytetään vain tason valintaan, eikä niitä tallenneta. Vertailutiedot ovat mukana sovelluksessa, joten verkkoyhteyttä ei tarvita.
 - **Testikuva (valinnainen).** Jos painat itse *Tallenna testikuva*, yksi ruutukuva ja siitä
   luetut nostot tallennetaan laitteen sovelluskohtaiseen kansioon. Ne eivät lähde laitteesta,
   ellet itse lähetä niitä.
@@ -81,6 +82,7 @@ product of, or endorsed by, Procyon Products or the makers of the game.
   reading* or close the notification.
 - **Catch history.** Counted fish (species, weight, time), the contest type, the lake name and your own result are stored in the app's own storage on the device. You can delete contests from the history, and everything is removed when you uninstall the app. The data does not leave the device unless you export it as a table yourself.
 - **Fishing spots (optional, off by default).** If you turn this on, the app reads your spot from the game's minimap and stores it with the fish on the device. This is a spot on the game's map, not the location of your device. You can delete the spots in the catch history. The spots and their fish are passed to the PP2 Kalapaikat app on the same device only when you press *Show on map*.
+- **Result level (optional, off by default).** If you turn this on, the app recognises the lake from the game's minimap and reads the game's date and clock from the screen. They are only used to choose the level and are not stored. The comparison data is included in the app, so no network connection is needed.
 - **Test image (optional).** Only if you press *Save test image* yourself, one screenshot and
   the catches read from it are saved to the app's own folder on your device. They do not leave
   the device unless you send them yourself.
