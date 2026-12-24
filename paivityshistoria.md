@@ -7,7 +7,17 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.3.0 beta** (23.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.4.0 beta** (25.12.2026). Päivitykset tulevat Google Play Kaupasta.
+
+## Uutta versiossa 1.4.0
+
+*25.12.2026*
+
+- Tulostaso (valinnainen): palkin värit kertovat, miten tuloksesi vertautuu järven tavalliseen tasoon Tulospalvelun kisoissa. Ota käyttöön kytkimestä "Näytä tulostaso palkissa" ja avaa minimap kerran kisan aikana. Luvut näkyvät palkkia napauttamalla.
+- Taso huomioi kisatyypin, keston, vuodenajan ja vuorokaudenajan.
+- Korjattu: 2 tunnin kisan kello luetaan alusta asti.
+- Korjattu: uusi kisa huomataan myös pitkän kisan jälkeen.
+- Korjattu: pitkä ilmoitus ei enää jätä palkkia leveäksi eikä peitä painikkeita.
 
 ## Uutta versiossa 1.3.0
 
@@ -121,6 +131,16 @@ Uusin versio: **1.3.0 beta** (23.12.2026). Päivitykset tulevat Google Play Kaup
 
 <details markdown="1">
 <summary><b>🇬🇧 English</b></summary>
+
+## New in 1.4.0
+
+*25 December 2026*
+
+- Result level (optional): colours in the bar compare your result with the usual level on the lake in results service contests. Turn on "Show result level in the bar" and open the minimap once during the contest. Tap the bar to see the numbers.
+- The level takes contest type, length, season and time of day into account.
+- Fixed: the clock of a 2-hour contest is read from the start.
+- Fixed: a new contest is also noticed after a longer one.
+- Fixed: a long message no longer leaves the bar wide or hides its buttons.
 
 ## New in 1.3.0
 
