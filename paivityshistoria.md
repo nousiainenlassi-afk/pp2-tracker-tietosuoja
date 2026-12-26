@@ -7,7 +7,7 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.4.0 beta** (25.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 26.12.2026). Päivitykset tulevat Google Play Kaupasta.
 
 ## Uutta versiossa 1.4.0
 
@@ -18,6 +18,7 @@ Uusin versio: **1.4.0 beta** (25.12.2026). Päivitykset tulevat Google Play Kaup
 - Korjattu: 2 tunnin kisan kello luetaan alusta asti.
 - Korjattu: uusi kisa huomataan myös pitkän kisan jälkeen.
 - Korjattu: pitkä ilmoitus ei enää jätä palkkia leveäksi eikä peitä painikkeita.
+- Päivitys 26.12.2026 (sama versionumero): korjattu tulostasot Siika-Valkeisen siika- ja kappalekisoissa sekä Telkänlammen Vain ahven, kpl -kisassa. Tulostasot päivitetty Tulospalvelun uusimmilla kisoilla.
 
 ## Uutta versiossa 1.3.0
 
@@ -141,6 +142,7 @@ Uusin versio: **1.4.0 beta** (25.12.2026). Päivitykset tulevat Google Play Kaup
 - Fixed: the clock of a 2-hour contest is read from the start.
 - Fixed: a new contest is also noticed after a longer one.
 - Fixed: a long message no longer leaves the bar wide or hides its buttons.
+- Update 26 December 2026 (same version number): fixed result levels for whitefish and piece-count contests on Siika-Valkeinen and for perch piece-count contests on Telkänlampi. Result levels updated with the latest contests from the results service.
 
 ## New in 1.3.0
 
