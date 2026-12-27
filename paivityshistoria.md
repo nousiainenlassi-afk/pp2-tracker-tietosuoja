@@ -7,7 +7,13 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 27.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.4.1 beta** (27.12.2026). Päivitykset tulevat Google Play Kaupasta.
+
+## Uutta versiossa 1.4.1
+
+*27.12.2026*
+
+- Tulostaso myös 1 tunnin kisoille. Taso on arvio (≈), koska Tulospalvelun kisat ovat 30 minuutin kisoja.
 
 ## Uutta versiossa 1.4.0
 
@@ -133,6 +139,12 @@ Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 27.12.2026). P�
 
 <details markdown="1">
 <summary><b>🇬🇧 English</b></summary>
+
+## New in 1.4.1
+
+*27 December 2026*
+
+- Result level for 1-hour contests too. The level is an estimate (≈), because the results service contests are 30 minutes long.
 
 ## New in 1.4.0
 
