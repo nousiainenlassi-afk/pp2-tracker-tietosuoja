@@ -7,7 +7,7 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 26.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 27.12.2026). Päivitykset tulevat Google Play Kaupasta.
 
 ## Uutta versiossa 1.4.0
 
@@ -19,6 +19,7 @@ Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 26.12.2026). P�
 - Korjattu: uusi kisa huomataan myös pitkän kisan jälkeen.
 - Korjattu: pitkä ilmoitus ei enää jätä palkkia leveäksi eikä peitä painikkeita.
 - Päivitys 26.12.2026 (sama versionumero): korjattu tulostasot Siika-Valkeisen siika- ja kappalekisoissa sekä Telkänlammen Vain ahven, kpl -kisassa. Tulostasot päivitetty Tulospalvelun uusimmilla kisoilla.
+- Päivitys 27.12.2026 (sama versionumero): tulostasoja tarkennettu laajasti, erityisesti kappalekisoissa. Tasot näkyvät vain kisatyypeille, jotka järvellä voi pelissä valita, ja yksikin järvellä pelattu Tulospalvelun kisa korvaa karkean arvion.
 
 ## Uutta versiossa 1.3.0
 
@@ -143,6 +144,7 @@ Uusin versio: **1.4.0 beta** (25.12.2026, tulostasot päivitetty 26.12.2026). P�
 - Fixed: a new contest is also noticed after a longer one.
 - Fixed: a long message no longer leaves the bar wide or hides its buttons.
 - Update 26 December 2026 (same version number): fixed result levels for whitefish and piece-count contests on Siika-Valkeinen and for perch piece-count contests on Telkänlampi. Result levels updated with the latest contests from the results service.
+- Update 27 December 2026 (same version number): result levels refined widely, especially for piece-count contests. Levels are shown only for contest types you can choose on the lake, and even a single results service contest on the lake replaces the rough estimate.
 
 ## New in 1.3.0
 
