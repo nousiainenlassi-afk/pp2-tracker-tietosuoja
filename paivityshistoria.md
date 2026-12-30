@@ -7,7 +7,16 @@ title: PP2 Tracker Android – päivityshistoria
 > 🇬🇧 **English:** the release notes are in the collapsible **English**
 > section at the bottom of this page.
 
-Uusin versio: **1.4.1 beta** (27.12.2026). Päivitykset tulevat Google Play Kaupasta.
+Uusin versio: **1.4.2 beta** (31.12.2026). Päivitykset tulevat Google Play Kaupasta.
+
+## Uutta versiossa 1.4.2
+
+*31.12.2026*
+
+- Korjattu: viestin tai toisen sovelluksen avaaminen kesken kisan saattoi antaa ilmoituksen "Luku katkesi, tarkista kalat" ja pysäyttää laskennan, kun ruudun jaossa oli valittu vain peli.
+- Korjattu: hetken paikallaan ollut ruutu ei enää aiheuta samaa ilmoitusta.
+- Etusivulla on linkki Play Kauppaan päivitysten tarkistamista varten. Tracker muistuttaa tarkistamisesta kahden viikon välein.
+- Tulostasot päivitetty Tulospalvelun uusimmilla kisoilla.
 
 ## Uutta versiossa 1.4.1
 
@@ -139,6 +148,15 @@ Uusin versio: **1.4.1 beta** (27.12.2026). Päivitykset tulevat Google Play Kaup
 
 <details markdown="1">
 <summary><b>🇬🇧 English</b></summary>
+
+## New in 1.4.2
+
+*31 December 2026*
+
+- Fixed: opening a message or another app during a contest could show "Reading cut out, check fish" and stop the counting when only the game was shared.
+- Fixed: a screen that stands still for a moment no longer causes the same notice.
+- The main screen has a link to Play Store for checking updates. Tracker reminds you to check every two weeks.
+- Result levels updated with the latest contests from the results service.
 
 ## New in 1.4.1
 
